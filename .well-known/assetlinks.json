@@ -1,1 +1,9 @@
 
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.fitdesknation.app",
+        "sha256_cert_fingerprints": ["37:33:8A:24:27:72:22:20:BC:B5:68:07:01:75:75:13:5E:3D:B9:E8:D1:73:31:79:8B:C8:EC:9D:3F:31:C9:C8"]
+      }
+    }]
